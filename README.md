@@ -91,7 +91,6 @@ tool_timeout_sec = 120.0
 IMAGEN_BASE_URL = "https://your-relay.example.com/v1"
 IMAGEN_API_KEY = "sk-your-api-key"
 IMAGEN_MODEL = "gpt-image-2.6-sunburst"
-IMAGEN_ENABLE_EXTENDED_FORMATS = "false"
 ```
 
 ### 2. Claude Code
@@ -115,8 +114,7 @@ claude mcp add imagen-mcp \
       "env": {
         "IMAGEN_BASE_URL": "https://your-relay.example.com/v1",
         "IMAGEN_API_KEY": "sk-your-api-key",
-        "IMAGEN_MODEL": "gpt-image-2.6-sunburst",
-        "IMAGEN_ENABLE_EXTENDED_FORMATS": "false"
+        "IMAGEN_MODEL": "gpt-image-2.6-sunburst"
       }
     }
   }
