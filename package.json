@@ -1,11 +1,12 @@
 {
-  "name": "@yang961226/imagen-mcp",
+  "name": "imagen-mcp-server",
   "version": "0.1.0",
   "description": "Lightweight OpenAI-compatible image generation and editing MCP server built on official MCP SDK v2 and OpenAI SDK, aligned with gpt-image-2.6",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
+    "imagen-mcp-server": "dist/index.js",
     "imagen-mcp": "dist/index.js"
   },
   "files": [

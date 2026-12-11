@@ -6,7 +6,7 @@
 
 基于官方 TypeScript **MCP SDK v2** 与官方 **OpenAI Node SDK** 构建，参数精确对齐 **`gpt-image-2.6`**，专为各类 Coding Agent / AI 客户端与自建中转站打造。
 
-[![npm version](https://img.shields.io/npm/v/%40yang961226%2Fimagen-mcp?style=flat-square&color=cb3837&logo=npm)](https://www.npmjs.com/package/@yang961226/imagen-mcp)
+[![npm version](https://img.shields.io/npm/v/imagen-mcp-server?style=flat-square&color=cb3837&logo=npm)](https://www.npmjs.com/package/imagen-mcp-server)
 [![CI](https://github.com/cipherTing/imagen-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/cipherTing/imagen-mcp/actions/workflows/ci.yml)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D22.0.0-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/)
 [![MCP SDK v2](https://img.shields.io/badge/MCP_SDK-v2-111827?style=flat-square)](https://github.com/modelcontextprotocol/typescript-sdk)
@@ -66,13 +66,13 @@ flowchart LR
 推荐直接通过 `npx` 在 MCP 客户端配置中零安装启动（无需手动 clone）：
 
 ```bash
-npx -y @yang961226/imagen-mcp
+npx -y imagen-mcp-server
 ```
 
 或全局安装：
 
 ```bash
-npm install -g @yang961226/imagen-mcp
+npm install -g imagen-mcp-server
 ```
 
 ---
@@ -84,7 +84,7 @@ npm install -g @yang961226/imagen-mcp
 ```toml
 [mcp_servers.imagen-mcp]
 command = "npx"
-args = ["-y", "@yang961226/imagen-mcp"]
+args = ["-y", "imagen-mcp-server"]
 tool_timeout_sec = 120.0
 
 [mcp_servers.imagen-mcp.env]
@@ -101,7 +101,7 @@ claude mcp add imagen-mcp \
   -e IMAGEN_BASE_URL="https://your-relay.example.com/v1" \
   -e IMAGEN_API_KEY="sk-your-api-key" \
   -e IMAGEN_MODEL="gpt-image-2.6-sunburst" \
-  -- npx -y @yang961226/imagen-mcp
+  -- npx -y imagen-mcp-server
 ```
 
 ### 3. Cursor / Windsurf / Claude Desktop / 通用 MCP JSON 配置
@@ -111,7 +111,7 @@ claude mcp add imagen-mcp \
   "mcpServers": {
     "imagen-mcp": {
       "command": "npx",
-      "args": ["-y", "@yang961226/imagen-mcp"],
+      "args": ["-y", "imagen-mcp-server"],
       "env": {
         "IMAGEN_BASE_URL": "https://your-relay.example.com/v1",
         "IMAGEN_API_KEY": "sk-your-api-key",
