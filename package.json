@@ -1,0 +1,61 @@
+{
+  "name": "@yang961226/imagen-mcp",
+  "version": "0.1.0",
+  "description": "Lightweight OpenAI-compatible image generation and editing MCP server built on official MCP SDK v2 and OpenAI SDK, aligned with gpt-image-2.6",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "imagen-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cipherTing/imagen-mcp.git"
+  },
+  "homepage": "https://github.com/cipherTing/imagen-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/cipherTing/imagen-mcp/issues"
+  },
+  "author": "cipherTing",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "openai",
+    "image-generation",
+    "image-editing",
+    "gpt-image",
+    "gpt-image-2.6",
+    "imagen"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.5.0",
+    "openai": "^7.72.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.5.0",
+    "@types/node": "^22.15.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
